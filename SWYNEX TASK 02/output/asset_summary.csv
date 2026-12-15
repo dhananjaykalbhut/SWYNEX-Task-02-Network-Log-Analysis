@@ -1,0 +1,4 @@
+asset,total_events,high_severity,medium_severity,low_severity
+LAB-01,8,3,3,2
+LAB-02,10,4,0,6
+LAB-03,6,3,1,2

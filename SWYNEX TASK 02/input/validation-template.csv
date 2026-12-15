@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid input,Valid input: 24 records,PASS,validation-all-tests.png
+T02,Missing or empty input,Input file is empty,Input file is empty,PASS,empty-test.csv
+T03,Constraint violation,Invalid severity: critical,Invalid severity: critical,PASS,constraint-test.csv

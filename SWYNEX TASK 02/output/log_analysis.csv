@@ -1,0 +1,25 @@
+event_id,asset,service,severity,event_type,decision,analyst_status,analyst_reason,false_positive_confirmed
+EVENT-0001,LAB-02,Installation,low,access_denied,allow,RECORDED_DECISION,No confirmed false-positive evidence available,NO
+EVENT-0002,LAB-02,Installation,low,access_denied,deny,RECORDED_DECISION,No confirmed false-positive evidence available,NO
+EVENT-0003,LAB-01,Consultation,high,configuration_change,deny,VERIFY_HIGH_SEVERITY,High severity requires supporting evidence,NO
+EVENT-0004,LAB-02,Consultation,high,login,allow,VERIFY_HIGH_SEVERITY,High severity requires supporting evidence,NO
+EVENT-0005,LAB-03,Repair,high,login,deny,VERIFY_HIGH_SEVERITY,High severity requires supporting evidence,NO
+EVENT-0006,LAB-03,Installation,low,configuration_change,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0007,LAB-03,Repair,medium,configuration_change,allow,RECORDED_DECISION,No confirmed false-positive evidence available,NO
+EVENT-0008,LAB-03,Installation,high,configuration_change,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0009,LAB-02,Repair,low,access_denied,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0010,LAB-02,Installation,low,configuration_change,allow,RECORDED_DECISION,No confirmed false-positive evidence available,NO
+EVENT-0011,LAB-03,Repair,low,access_denied,deny,RECORDED_DECISION,No confirmed false-positive evidence available,NO
+EVENT-0012,LAB-03,Repair,high,configuration_change,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0013,LAB-02,Repair,high,access_denied,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0014,LAB-01,Consultation,high,login,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0015,LAB-02,Consultation,low,configuration_change,allow,RECORDED_DECISION,No confirmed false-positive evidence available,NO
+EVENT-0016,LAB-01,Installation,low,configuration_change,deny,RECORDED_DECISION,No confirmed false-positive evidence available,NO
+EVENT-0017,LAB-01,Consultation,high,access_denied,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0018,LAB-02,Installation,low,login,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0019,LAB-01,Consultation,medium,configuration_change,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0020,LAB-02,Repair,high,login,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0021,LAB-01,Consultation,low,access_denied,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow,VERIFY_HIGH_SEVERITY,High severity requires supporting evidence,NO
+EVENT-0023,LAB-01,Consultation,medium,configuration_change,review,REVIEW_REQUIRED,Recorded decision requires investigation,NO
+EVENT-0024,LAB-01,Installation,medium,access_denied,allow,RECORDED_DECISION,No confirmed false-positive evidence available,NO

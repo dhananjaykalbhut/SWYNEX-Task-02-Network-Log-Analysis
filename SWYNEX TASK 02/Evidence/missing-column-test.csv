@@ -1,0 +1,2 @@
+event_id,asset,service,severity,decision
+E01,LAB-01,SSH,high,review

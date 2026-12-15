@@ -1,0 +1,10 @@
+asset,decision,event_count
+LAB-01,allow,1
+LAB-01,deny,2
+LAB-01,review,5
+LAB-02,allow,5
+LAB-02,deny,1
+LAB-02,review,4
+LAB-03,allow,1
+LAB-03,deny,2
+LAB-03,review,3
